@@ -83,8 +83,8 @@ All automated checks run against 26 curated real-world cases (`TestSet.swift`, c
 
 <!-- Upload screenshots ke repo lalu sesuaikan nama filenya -->
 <p align="center">
-  <img src="screenshot_1.PNG" width="28%" alt="CekDulu Input Screen" />
-  <img src="screenshot_2.PNG" width="28%" alt="CekDulu Verdict & Explanation Screen" />
+  <img src="CekDulu - Landing Page.jpeg" width="28%" alt="CekDulu Landing Page" />
+  <img src="CekDulu - Output Page.jpeg" width="28%" alt="CekDulu Output Page" />
 </p>
 
 ## Repository Structure
