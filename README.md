@@ -114,18 +114,12 @@ All automated checks run against 26 curated real-world cases (`TestSet.swift`, c
 │   └── Spike/
 │       ├── FoundationModelsSpike.swift  # Day 1 Foundation Models prototype
 │       └── BahasaProbe.swift            # 3-case controlled language probe
-├── Alat/
-│   ├── main.swift                   # Headless CLI regression runner
-│   ├── ocr/main.swift               # Headless PNG-to-Vision OCR cross-validation runner
-│   └── ml/                          # Create ML MaxEnt training/eval scripts, CSVs, and .mlmodel
-├── jalankan-uji.sh                  # Run 26-case text regression suite via swiftc
-├── jalankan-uji-ocr.sh              # Run 26-case OCR cross-validation suite
-├── jalankan-ml.sh                   # Train & evaluate Create ML baseline
-├── PLAN.md                          # Project north star & 7-day plan
+├── CekDulu - Landing Page.jpeg      # App screenshot
+├── CekDulu - Output Page.jpeg       # App screenshot
 ├── RUBRIK-SINYAL.md                 # Full signal specification & interview principles
 ├── TEST-SET.md                      # Documented 27-case test corpus with provenance
-├── CATATAN-HARI-1.md                # Foundation Models empirical investigation log
-└── CATATAN-HARI-3.md                # Rubric engineering & OCR cross-validation log
+├── .gitignore
+└── README.md
 ```
 
 ## Running Locally
